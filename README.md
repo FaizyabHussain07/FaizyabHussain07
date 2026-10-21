@@ -2,189 +2,108 @@
 
 # Faizyab Hussain
 
-### Solo Builder · Full-Stack Developer · AI Product Builder
+### Full-Stack Developer · AI Engineer · AI Product Builder
 
-I build **web products, SaaS, developer tools, and AI-powered applications**.
+I build **web products, SaaS applications, developer tools, and AI-powered experiences**.
 
-I like turning ideas into working products — from the first sketch to deployment.
-
-<br />
-
-[Portfolio](https://faizyab-hussain.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/faizyabhussain) · [X](https://x.com/FaizyabHus74391)
+[LinkedIn](https://www.linkedin.com/in/faizyabhussain) · [X](https://x.com/FaizyabHus74391) · [Email](mailto:syedfaizyabhussain07@gmail.com)
 
 </div>
 
 ---
 
-## What I'm Building
+## About Me
 
-I'm interested in the intersection of **software, AI, and products**.
+I enjoy turning ideas into useful, well-designed products — from the first sketch to deployment. My work sits at the intersection of **software engineering, AI, and product development**.
 
-Right now, I'm exploring:
+I'm currently exploring:
 
-* AI engineering & agentic systems
-* Full-stack product development
-* SaaS & developer tools
-* AI-powered workflows
-* Product design & experimentation
-
----
+- AI engineering and agentic systems
+- Full-stack product development
+- SaaS and developer tools
+- AI-powered workflows
+- Product design and experimentation
 
 ## Selected Builds
 
 ### [TeleCloud](https://app-telecloud.vercel.app/)
 
-**Private cloud storage powered by Telegram.**
-
-Upload, organize, search, preview and share files across devices while using a private Telegram channel for file storage.
+**Private cloud storage powered by Telegram.** Upload, organize, search, preview, and share files across devices while using a private Telegram channel for storage.
 
 `Next.js` `PostgreSQL` `Telegram API` `OAuth`
 
----
-
 ### [DevPass](https://devpass-app.vercel.app/)
 
-**A professional identity platform for software engineers.**
-
-A developer passport concept combining verified profiles, GitHub analysis, role-based assessments, AI-generated summaries and company matching.
+**A professional identity platform for software engineers.** A developer passport concept combining verified profiles, GitHub analysis, role-based assessments, AI-generated summaries, and company matching.
 
 `React` `Node.js` `AI APIs` `REST API`
 
----
-
 ### [Slik](https://slik-dev.vercel.app/)
 
-**A SaaS starter and project generation toolkit.**
-
-A multi-framework boilerplate with authentication, dashboards, admin panels and a CLI to help developers move from idea to starting code faster.
+**A SaaS starter and project-generation toolkit.** A multi-framework boilerplate with authentication, dashboards, admin panels, and a CLI to help developers move from idea to starting code faster.
 
 `Next.js` `React` `Supabase` `CLI`
 
----
-
 ### [PasteLink Pro](https://paste-link-pro.vercel.app/)
 
-**Temporary text and code sharing.**
-
-Secure sharing with password protection, burn-after-read, automatic expiry, unique links and QR codes.
+**Temporary text and code sharing.** Secure sharing with password protection, burn-after-read, automatic expiry, unique links, and QR codes.
 
 `React` `Node.js` `MongoDB`
 
----
-
 ### [PromptAudit](https://prompt-audit.lovable.app/)
 
-**AI-powered SEO, GEO & AEO auditing.**
-
-Analyze a public website, identify issues and generate actionable AI prompts for fixing them.
+**AI-powered SEO, GEO, and AEO auditing.** Analyze a public website, identify issues, and generate actionable AI prompts for fixing them.
 
 `React` `AI APIs` `Node.js`
 
----
-
 ### [Web Template Hub](https://web-template-hub.netlify.app/)
 
-**Open-source templates and UI components for builders.**
-
-A growing collection of reusable HTML templates and Tailwind CSS components designed for fast prototyping and production use.
+**Open-source templates and UI components for builders.** A collection of reusable HTML templates and Tailwind CSS components for fast prototyping and production work.
 
 `HTML` `Tailwind CSS` `JavaScript`
 
----
-
 ## Other Experiments
 
-I've also built and explored products across different problem spaces:
+- **QuizSpark** — AI-powered quiz generation
+- **ClinicFlow** — Clinic management and appointment system
+- **BuildLayout** — Browser-based 2D floor-plan editor
+- **Readme.ai** — AI-powered GitHub README builder
 
-**QuizSpark** — AI-powered quiz generation
+I've also explored website concepts for restaurants, gyms, clinics, law firms, real estate, home services, and other businesses.
 
-**ClinicFlow** — Clinic management and appointment system
+## Tech Stack
 
-**BuildLayout** — Browser-based 2D floor-plan editor
-
-**Readme.ai** — AI-powered GitHub README builder
-
-And a collection of website concepts for restaurants, gyms, clinics, law firms, real estate, home services and other businesses.
-
-[**See all projects →**](https://faizyab-hussain.vercel.app/projects)
-
----
-
-## Stack
-
-**Languages & Frontend**
-
+**Languages and frontend**
 `TypeScript` · `JavaScript` · `React` · `Next.js` · `HTML` · `CSS`
 
 **Styling**
-
 `Tailwind CSS`
 
-**Backend & Data**
-
+**Backend and data**
 `Node.js` · `Express` · `PostgreSQL` · `MongoDB` · `Supabase` · `REST APIs`
 
-**AI & Product**
-
+**AI and product**
 `LLM APIs` · `AI Agents` · `AI Workflows`
 
-**Tools & Infrastructure**
-
+**Tools and infrastructure**
 `Git` · `GitHub` · `Vercel` · `Figma` · `VS Code`
-
----
 
 ## How I Build
 
 ```text
-Problem
-   ↓
-Idea
-   ↓
-Build
-   ↓
-Ship
-   ↓
-Learn
-   ↓
-Iterate
+Problem → Idea → Build → Ship → Learn → Iterate
 ```
 
-I prefer building real things over waiting for the perfect idea.
-
-Some projects become products.
-
-Some become experiments.
-
-Either way, each one teaches me something new.
-
----
+I prefer building real things over waiting for the perfect idea. Some projects become products; others become experiments. Either way, each one teaches me something new.
 
 ## Currently Learning
 
-* AI Engineering
-* Agentic AI
-* LLM application development
-* Backend architecture
-* SaaS architecture
-* Product engineering
-* Building and shipping faster
-
----
-
-## Find Me
-
-**Portfolio**
-https://faizyab-hussain.vercel.app/
-
-**LinkedIn**
-https://www.linkedin.com/in/faizyabhussain
-
-**X**
-https://x.com/FaizyabHus74391
-
-**Email**
-[syedfaizyabhussain07@gmail.com](mailto:syedfaizyabhussain07@gmail.com)
+- AI engineering
+- Agentic AI
+- LLM application development
+- Backend and SaaS architecture
+- Product engineering
+- Building and shipping faster
 
 ---
 
