@@ -6,7 +6,7 @@
 
 I turn product ideas into well-structured web applications, SaaS platforms, developer tools, and AI-powered workflows — from the first architecture decision to deployment.
 
-[Portfolio](https://faizyab.me/) · [Products](https://faizyab.me/products) · [LinkedIn](https://www.linkedin.com/in/faizyabhussain) · [X](https://x.com/FaizyabHus74391) · [Email](mailto:syedfaizyabhussain07@gmail.com)
+[Portfolio](https://faizyab.me/) · [Products](https://faizyab.me/products) · [LinkedIn](https://www.linkedin.com/in/faizyabhussain) · [X](https://x.com/FaizyabHus74391) · [Email](mailto:faizyabdev@gmail.com)
 
 </div>
 
@@ -111,7 +111,7 @@ Technical notes and product case studies are available on [faizyab.me](https://f
 - **GitHub:** [@FaizyabHussain07](https://github.com/FaizyabHussain07)
 - **LinkedIn:** [Faizyab Hussain](https://www.linkedin.com/in/faizyabhussain)
 - **X:** [@FaizyabHus74391](https://x.com/FaizyabHus74391)
-- **Email:** [syedfaizyabhussain07@gmail.com](mailto:syedfaizyabhussain07@gmail.com)
+- **Email:** [syedfaizyabhussain07@gmail.com](mailto:faizyabdev@gmail.com)
 
 <div align="center">
 
