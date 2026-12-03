@@ -2,115 +2,119 @@
 
 # Faizyab Hussain
 
-### Full-Stack Developer · AI Engineer · AI Product Builder
+**Independent Product Engineer · Full-Stack Developer · AI Builder**
 
-I build **web products, SaaS applications, developer tools, and AI-powered experiences**.
+I turn product ideas into well-structured web applications, SaaS platforms, developer tools, and AI-powered workflows — from the first architecture decision to deployment.
 
-[LinkedIn](https://www.linkedin.com/in/faizyabhussain) · [X](https://x.com/FaizyabHus74391) · [Email](mailto:syedfaizyabhussain07@gmail.com)
+[Portfolio](https://faizyab.me/) · [Products](https://faizyab.me/products) · [LinkedIn](https://www.linkedin.com/in/faizyabhussain) · [X](https://x.com/FaizyabHus74391) · [Email](mailto:syedfaizyabhussain07@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## Profile
 
-I enjoy turning ideas into useful, well-designed products — from the first sketch to deployment. My work sits at the intersection of **software engineering, AI, and product development**.
+I build at the intersection of **software, AI, and product design**. My work spans developer-facing platforms, SaaS applications, open-source tools, and experimental AI products.
 
-I'm currently exploring:
+- **Product engineering:** taking an idea from problem definition and system design through implementation and release.
+- **Full-stack development:** building maintainable interfaces, APIs, data models, authentication, and deployment workflows.
+- **AI applications:** integrating LLM APIs into practical products rather than isolated demos.
+- **Developer experience:** creating tools that remove repetitive setup and make complex workflows easier to reason about.
+- **Open source:** publishing reusable templates, utilities, and applications with clear documentation.
 
-- AI engineering and agentic systems
-- Full-stack product development
-- SaaS and developer tools
-- AI-powered workflows
-- Product design and experimentation
-
-## Selected Builds
-
-### [TeleCloud](https://app-telecloud.vercel.app/)
-
-**Private cloud storage powered by Telegram.** Upload, organize, search, preview, and share files across devices while using a private Telegram channel for storage.
-
-`Next.js` `PostgreSQL` `Telegram API` `OAuth`
-
-### [DevPass](https://devpass-app.vercel.app/)
-
-**A professional identity platform for software engineers.** A developer passport concept combining verified profiles, GitHub analysis, role-based assessments, AI-generated summaries, and company matching.
-
-`React` `Node.js` `AI APIs` `REST API`
-
-### [Slik](https://slik-dev.vercel.app/)
-
-**A SaaS starter and project-generation toolkit.** A multi-framework boilerplate with authentication, dashboards, admin panels, and a CLI to help developers move from idea to starting code faster.
-
-`Next.js` `React` `Supabase` `CLI`
-
-### [PasteLink Pro](https://paste-link-pro.vercel.app/)
-
-**Temporary text and code sharing.** Secure sharing with password protection, burn-after-read, automatic expiry, unique links, and QR codes.
-
-`React` `Node.js` `MongoDB`
-
-### [PromptAudit](https://prompt-audit.lovable.app/)
-
-**AI-powered SEO, GEO, and AEO auditing.** Analyze a public website, identify issues, and generate actionable AI prompts for fixing them.
-
-`React` `AI APIs` `Node.js`
-
-### [Web Template Hub](https://web-template-hub.netlify.app/)
-
-**Open-source templates and UI components for builders.** A collection of reusable HTML templates and Tailwind CSS components for fast prototyping and production work.
-
-`HTML` `Tailwind CSS` `JavaScript`
-
-## Other Experiments
-
-- **QuizSpark** — AI-powered quiz generation
-- **ClinicFlow** — Clinic management and appointment system
-- **BuildLayout** — Browser-based 2D floor-plan editor
-- **Readme.ai** — AI-powered GitHub README builder
-
-I've also explored website concepts for restaurants, gyms, clinics, law firms, real estate, home services, and other businesses.
-
-## Tech Stack
-
-**Languages and frontend**
-`TypeScript` · `JavaScript` · `React` · `Next.js` · `HTML` · `CSS`
-
-**Styling**
-`Tailwind CSS`
-
-**Backend and data**
-`Node.js` · `Express` · `PostgreSQL` · `MongoDB` · `Supabase` · `REST APIs`
-
-**AI and product**
-`LLM APIs` · `AI Agents` · `AI Workflows`
-
-**Tools and infrastructure**
-`Git` · `GitHub` · `Vercel` · `Figma` · `VS Code`
-
-## How I Build
-
-```text
-Problem → Idea → Build → Ship → Learn → Iterate
-```
-
-I prefer building real things over waiting for the perfect idea. Some projects become products; others become experiments. Either way, each one teaches me something new.
-
-## Currently Learning
-
-- AI engineering
-- Agentic AI
-- LLM application development
-- Backend and SaaS architecture
-- Product engineering
-- Building and shipping faster
+Based in **Karachi, Pakistan**.
 
 ---
+
+## Selected Products
+
+| Product | What it does | Core stack |
+|:--|:--|:--|
+| [**Formivo**](https://formivo.faizyab.me/) | A developer-first form endpoint that turns existing website submissions into an organised lead dashboard. | Next.js, TypeScript, Supabase, PostgreSQL |
+| [**TeleCloud**](https://app-telecloud.vercel.app/) | A private cloud-drive experience that stores file bytes in a Telegram channel you control. | Next.js, PostgreSQL, Telegram API, OAuth |
+| [**PasteLink Pro**](https://paste-link-pro.vercel.app/) | Account-free text sharing with expiry, password protection, and burn-after-read. | JavaScript, Redis, Serverless Functions |
+| [**Slik**](https://slik-dev.vercel.app/) | A CLI for scaffolding full-stack SaaS starters with authentication, dashboards, and admin panels. | Node.js, React, Next.js, Supabase |
+| [**Web Template Hub**](https://web-template-hub.netlify.app/) | An open-source collection of production-ready HTML templates and Tailwind CSS components. | HTML, Tailwind CSS, JavaScript |
+| [**LinkScope**](https://linkscope.faizyab.me/) | Privacy-first link intelligence for inspecting metadata, SEO signals, and social previews. | Next.js, TypeScript, Cheerio, Zod |
+| [**OpenYouClips**](https://github.com/FaizyabHussain07/OpenYouClips) | An open-source AI video-clipping workspace with caption editing, smart reframing, and creator exports. | React, Node.js, Gemini API, FFmpeg |
+| [**StackForge**](https://github.com/FaizyabHussain07/StackForge) | A 3D precision-stacking web game with procedural slicing, leaderboards, and replay sharing. | React, Three.js, Firebase, TypeScript |
+
+More experiments and product work is documented in the [portfolio archive](https://faizyab.me/products).
+
+---
+
+## Engineering Approach
+
+I care as much about the decisions around the code as the code itself.
+
+**Product boundaries before implementation**
+
+A clear understanding of the user, the workflow, and the smallest useful release keeps the architecture honest.
+
+**Security close to the data**
+
+Authentication and authorisation belong in the data layer and server boundaries, not only in the interface.
+
+**Performance as part of the experience**
+
+Fast pages, predictable interactions, and small payloads are product features — not finishing touches.
+
+**Maintainable over clever**
+
+I favour explicit types, predictable structure, documented contracts, and code that another developer can safely change.
+
+**Ship, learn, iterate**
+
+Real products produce better feedback than perfect plans. I prefer a focused release followed by deliberate improvement.
+
+---
+
+## Technical Stack
+
+**Languages**
+
+`TypeScript` · `JavaScript` · `HTML` · `CSS` · `SQL`
+
+**Frontend**
+
+`React` · `Next.js` · `Tailwind CSS` · `Responsive Design` · `Accessibility`
+
+**Backend & Data**
+
+`Node.js` · `Express` · `PostgreSQL` · `MongoDB` · `Redis` · `Supabase` · `Firebase` · `REST APIs`
+
+**AI & Media**
+
+`LLM APIs` · `AI Workflows` · `Gemini API` · `FFmpeg`
+
+**Tooling & Infrastructure**
+
+`Git` · `GitHub` · `Vercel` · `npm` · `Vite` · `Figma` · `VS Code`
+
+---
+
+## Current Focus
+
+- Building **Formivo** into a complete form-to-lead platform.
+- Exploring practical **AI video and content workflows**.
+- Creating developer tools that reduce setup time and improve product velocity.
+- Writing about architecture, product engineering, and lessons from shipping real software.
+
+Technical notes and product case studies are available on [faizyab.me](https://faizyab.me/blog).
+
+---
+
+## Connect
+
+- **Portfolio:** [faizyab.me](https://faizyab.me/)
+- **Products:** [faizyab.me/products](https://faizyab.me/products)
+- **GitHub:** [@FaizyabHussain07](https://github.com/FaizyabHussain07)
+- **LinkedIn:** [Faizyab Hussain](https://www.linkedin.com/in/faizyabhussain)
+- **X:** [@FaizyabHus74391](https://x.com/FaizyabHus74391)
+- **Email:** [syedfaizyabhussain07@gmail.com](mailto:syedfaizyabhussain07@gmail.com)
 
 <div align="center">
 
 ### Build. Ship. Learn. Repeat.
-
-<sub>Building products from Karachi, Pakistan.</sub>
 
 </div>
